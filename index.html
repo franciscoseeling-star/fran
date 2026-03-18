@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraTec | Cuidado de la piel</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+    <style>
+        /* === ESTILOS GENERALES (CSS) === */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #121212; /* Color de fondo oscuro */
+            color: #f0f0f0; /* Texto claro */
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: #d4af37; /* Toque dorado elegante */
+            text-align: center;
+        }
+
+        /* === SECCIÓN DE BIENVENIDA === */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(rgba(18, 18, 18, 0.8), rgba(18, 18, 18, 0.9)), url('https://images.unsplash.com/photo-1615397323136-2342898971f1?auto=format&fit=crop&q=80&w=1000') center/cover;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+            color: #cccccc;
+        }
+
+        /* === GALERÍA DE FOTOS === */
+        .galeria-contenedor {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .grid-fotos {
+            display: grid;
+            /* Aquí ocurre la magia responsiva de la grilla */
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .grid-fotos img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .grid-fotos img:hover {
+            transform: scale(1.05); /* Efecto al pasar el mouse */
+        }
+
+        /* === FORMULARIO DE CONTACTO === */
+        .contacto-contenedor {
+            background-color: #1a1a1a;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, textarea {
+            padding: 15px;
+            background-color: #2a2a2a;
+            border: 1px solid #444;
+            color: white;
+            border-radius: 5px;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        button {
+            padding: 15px;
+            background-color: #d4af37;
+            color: #121212;
+            border: none;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: #b5952f;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>AuraTec</h1>
+        <p>Nacida en la tranquilidad de la cuarentena, diseñamos fórmulas que combinan ciencia y naturaleza. Descubre el equilibrio perfecto para tu piel.</p>
+    </section>
+
+    <section class="galeria-contenedor">
+        <h2>Nuestra Esencia</h2>
+        <div class="grid-fotos">
+            <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&q=80&w=500" alt="Producto 1">
+            <img src="https://images.unsplash.com/photo-1570194065650-d99fb4b8ceb0?auto=format&fit=crop&q=80&w=500" alt="Textura 2">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&q=80&w=500" alt="Ingredientes 3">
+        </div>
+    </section>
+
+    <section class="contacto-contenedor">
+        <h2>Únete a la lista de espera</h2>
+        <form action="#" method="POST">
+            <input type="text" placeholder="Tu nombre" required>
+            <input type="email" placeholder="Tu correo electrónico" required>
+            <textarea rows="4" placeholder="¿Qué buscas en tu rutina ideal?" required></textarea>
+            <button type="submit">Enviar mensaje</button>
+        </form>
+    </section>
+
+</body>
+</html>
